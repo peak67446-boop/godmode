@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "godmode",
+  "version": "${version}",
+  "name": "God Mode",
+  "description": "Eres imposible de matar. Usa /god para activar o desactivar.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.godmode.GodMode"]
+  },
+  "depends": {
+    "fabricloader": ">=0.11.3",
+    "fabric": "*",
+    "minecraft": "1.16.x",
+    "java": ">=8"
+  }
+}
